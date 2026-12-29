@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 records and identify 3 assets,"24 records, 3 assets",PASS,output/asset-register.csv
+T02,Empty input,Reject empty dataset,Input contains no records,PASS,Synthetic empty-input test
+T03,Duplicate event ID,Reject duplicate event IDs,Duplicate event IDs found,PASS,Synthetic duplicate test

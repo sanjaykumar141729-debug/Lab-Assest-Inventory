@@ -1,0 +1,20 @@
+
+Starting Lab Asset Inventory...
+
+PROJECT COMPLETED
+Total records: 24
+Unique assets: 3
+
+ASSET REGISTER
+asset_id                       owner  event_count                           services          severity                                event_types           decisions
+  LAB-01 Not provided in source data            8         Consultation; Installation high; low; medium access_denied; configuration_change; login allow; deny; review
+  LAB-02 Not provided in source data           10 Consultation; Installation; Repair         high; low access_denied; configuration_change; login allow; deny; review
+  LAB-03 Not provided in source data            6               Installation; Repair high; low; medium access_denied; configuration_change; login allow; deny; review
+
+VALIDATION RESULTS
+test_id          test_case                                expected                  observed pass_fail                   evidence
+    T01       Normal input Accept 24 records and identify 3 assets      24 records, 3 assets      PASS  output/asset-register.csv
+    T02        Empty input                    Reject empty dataset Input contains no records      PASS Synthetic empty-input test
+    T03 Duplicate event ID              Reject duplicate event IDs Duplicate event IDs found      PASS   Synthetic duplicate test
+
+All output files generated successfully!
